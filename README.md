@@ -34,3 +34,11 @@ This project avoids expensive database hosting by using Google Sheets as a headl
 3. **TRANSACTIONS_DB:** Logs active orders, amounts, and exact timestamps.
 
 The frontend uses the `gviz/tq` endpoint to securely fetch this data as a JSON object, parses it using standard JavaScript, and injects it dynamically into the DOM.
+
+**🚀 Live Demo:** [Click here to view the live app!] https://canteen-pay.onrender.com
+
+A lightweight, serverless web application designed to display a dynamic canteen menu, showcase meal combos, and track daily transactions. This project leverages **Google Sheets as a backend database**, allowing canteen admins to update prices and items in real-time without needing to edit any code.
+
+---
+
+## ✨ Features
