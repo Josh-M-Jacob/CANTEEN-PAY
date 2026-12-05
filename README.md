@@ -286,16 +286,20 @@ A lightweight, serverless web application designed to display a dynamic canteen 
 
 ```
 canteen-pay/
-├── README.md                  # This file
-├── mcproject2.ino            # Main ESP32 Arduino sketch
-├── rm_qrcode.c               # QR code generation library (C implementation)
-├── rm_qrcode.h               # QR code header file
-├── apps_script.js            # Google Apps Script for Sheets integration
-├── esp32_code/               # Additional ESP32 utilities
-│   └── (other ESP32 modules)
-├── canteenpay.ino            # Configuration file for TFT pins & credentials
-├── requirements.txt          # Python dependencies (if using backend)
-└── (other configuration files)
+├── ASSETS/                  # Combo and menu item images
+│   ├── biriyani.png
+│   ├── meals and fish fry.jpg
+│   ├── parotta beef.jpg
+│   ├── samosa and tea.jpg
+│   └── snacks and coffee.jpg
+├── INDEX.html               # Main canteen web app interface
+├── RECEIPT.html             # Digital e-bill receipt page
+├── SERVER.js                # Frontend/server logic & Google Sheets integration
+├── STYLE.css                # Web app styling and layout
+├── canteenpay.ino           # ESP32 kiosk firmware sketch
+├── rm_qrcode.c              # QR code generation library (C implementation)
+├── rm_qrcode.h              # QR code header file
+└── README.md                # Project documentation
 ```
 
 ### File Descriptions
